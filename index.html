@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calcul</title>
+</head>
+<body>
+    <form> 
+        <label id="amount" >loan amount</label>
+        <input type="text">
+        <br>
+        <label id="duration">duration in months</label>
+        <input type="text">
+        <br>
+        <label id="slry" >salary</label>
+        <input type="text">
+        <br>
+        <button id="btn">Calculate</button>
+    </form>
+
+    <script>
+        const duration = document.getElementById("duration");
+        const salary = document.getElementById("slry");
+        const btn = document.getElementById("btn");
+     
+        if(duration===years){
+          alert("entrez la duration exct")
+        }
+        if (duration<=12){
+            return 0.3;
+        
+        }
+        else if (duration>13&& duration < 36 ){
+             return 0.5 ;
+        }
+        else( duration >36){
+            return 0.7;
+        }
+        
+        
+      
+    </script>
+</body>
+</html>
